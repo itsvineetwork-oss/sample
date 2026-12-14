@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Studio — Modern Digital Experiences</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Apex<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="btn-icon" aria-label="Toggle Dark Mode">🌓</button>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="badge">Sample Starter Template</span>
+        <h1>Build clean, fast, and responsive web experiences.</h1>
+        <p>
+          A lightweight starter project built with semantic HTML5, modern CSS custom properties, and vanilla JavaScript.
+        </p>
+        <div class="hero-actions">
+          <a href="#features" class="btn btn-primary">Explore Features</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Core Features</h2>
+          <p>Everything you need to kickstart your next web project.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Zero Dependencies</h3>
+            <p>Pure HTML, CSS, and JavaScript with fast load times and no build step required.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎨</div>
+            <h3>Theme Switching</h3>
+            <p>Built-in light and dark mode support powered by CSS variables and LocalStorage.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📱</div>
+            <h3>Responsive Grid</h3>
+            <p>Fluid layouts using CSS Grid and Flexbox that adapt seamlessly to any screen size.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive Counter Demo</h2>
+          <p>A quick interactive component demonstrating DOM manipulation in <code>script.js</code>.</p>
+        </div>
+        <div class="demo-box">
+          <p class="counter-label">Current Count</p>
+          <div id="counterValue" class="counter-value">0</div>
+          <div class="counter-controls">
+            <button id="decrementBtn" class="btn btn-secondary">- Decrease</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+            <button id="incrementBtn" class="btn btn-primary">+ Increase</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-wrapper">
+        <div class="section-header">
+          <h2>Contact Us</h2>
+          <p>Send a test message using the interactive form below.</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Apex Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
